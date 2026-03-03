@@ -2,6 +2,8 @@
 
 Este é um projeto de **site para clínica médica**, desenvolvido totalmente por mim, com foco em **HTML semântico** e **design responsivo**, visando aprimorar minhas habilidades em front-end.
 
+📅 **Produzido em:** 11/2024
+
 ## Sobre o Projeto
 
 - Estrutura semântica em HTML5 (`<header>`, `<nav>`, `<section>`, `<footer>`).
